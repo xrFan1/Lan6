@@ -1,0 +1,11 @@
+debug/chatserver.o
+debug/database.o
+debug/main.o
+debug/mainwindow.o
+debug/serverworker.o
+debug/threadedserver.o
+debug/moc_chatserver.o
+debug/moc_database.o
+debug/moc_mainwindow.o
+debug/moc_serverworker.o
+debug/moc_threadedserver.o

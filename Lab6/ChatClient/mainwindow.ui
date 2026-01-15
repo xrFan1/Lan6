@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>895</width>
+    <height>639</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>聊天室客户端</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#titleLabel{
+background:white;
+border:none;
+border-bottom:1px solid black;
+padding:5px;
+font:24pt&quot;黑体&quot;;
+color:rgb(255,255,255);
+background-color:rgba(0,170,127,255);
+}
+
+#mainFrame{
+border:none;
+background:white;
+}
+
+#loginFrame{
+background:qlineargardlient(x1:0,y1:0,x2:0,y2:1,stop:0#ddf,stop:1#aaf);
+border:1px solid gray;
+padding:10px;
+border-radius:25px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_3">
+    <item>
+     <widget class="QLabel" name="titleLabel">
+      <property name="styleSheet">
+       <string notr="true">#titleLabel{
+background:white;
+border:none;
+border-bottom:1px solid black;
+padding:5px;
+font:24pt&quot;黑体&quot;;
+color:rgb(255,255,255);
+background-color:rgba(0,170,127,255);
+}
+
+#mainFrame{
+border:none;
+background:white;
+}
+
+#loginFrame{
+background:qlineargardlient(x1:0,y1:0,x2:0,y2:1,stop:0#ddf,stop:1#aaf);
+border:1px solid gray;
+padding:10px;
+border-radius:25px;
+}</string>
+      </property>
+      <property name="text">
+       <string>樊鑫蕊的聊天室</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <property name="currentIndex">
+       <number>1</number>
+      </property>
+      <widget class="QWidget" name="loginPage">
+       <layout class="QGridLayout" name="gridLayout_2">
+        <item row="2" column="1">
+         <spacer name="verticalSpacer_3">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeType">
+           <enum>QSizePolicy::Policy::Fixed</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>160</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="0" column="1">
+         <spacer name="verticalSpacer_2">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeType">
+           <enum>QSizePolicy::Policy::Fixed</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>40</width>
+            <height>160</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="1" column="0">
+         <spacer name="horizontalSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Horizontal</enum>
+          </property>
+          <property name="sizeType">
+           <enum>QSizePolicy::Policy::Fixed</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>230</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item row="1" column="1">
+         <widget class="QFrame" name="loginFrame">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Shadow::Raised</enum>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <item>
+            <layout class="QGridLayout" name="gridLayout_3">
+             <item row="0" column="1">
+              <spacer name="verticalSpacer_4">
+               <property name="orientation">
+                <enum>Qt::Orientation::Vertical</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>20</width>
+                 <height>40</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item row="1" column="0">
+              <spacer name="horizontalSpacer_3">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item row="1" column="3">
+              <spacer name="horizontalSpacer_4">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item row="3" column="1">
+              <spacer name="verticalSpacer_5">
+               <property name="orientation">
+                <enum>Qt::Orientation::Vertical</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>20</width>
+                 <height>40</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item row="1" column="1">
+              <layout class="QVBoxLayout" name="verticalLayout">
+               <item>
+                <layout class="QGridLayout" name="gridLayout">
+                 <item row="1" column="0">
+                  <widget class="QLabel" name="label">
+                   <property name="text">
+                    <string>昵称</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item row="0" column="0">
+                  <widget class="QLabel" name="label_2">
+                   <property name="text">
+                    <string>服务器地址</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item row="0" column="1">
+                  <widget class="QLineEdit" name="serverEdit">
+                   <property name="text">
+                    <string>127.0.0.1</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item row="1" column="1">
+                  <widget class="QLineEdit" name="usernameEdit">
+                   <property name="text">
+                    <string>Fxr</string>
+                   </property>
+                  </widget>
+                 </item>
+                </layout>
+               </item>
+               <item>
+                <spacer name="verticalSpacer">
+                 <property name="orientation">
+                  <enum>Qt::Orientation::Vertical</enum>
+                 </property>
+                 <property name="sizeType">
+                  <enum>QSizePolicy::Policy::Fixed</enum>
+                 </property>
+                 <property name="sizeHint" stdset="0">
+                  <size>
+                   <width>20</width>
+                   <height>13</height>
+                  </size>
+                 </property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="loginButton">
+                 <property name="text">
+                  <string>登录聊天室</string>
+                 </property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item row="1" column="2">
+         <spacer name="horizontalSpacer_2">
+          <property name="orientation">
+           <enum>Qt::Orientation::Horizontal</enum>
+          </property>
+          <property name="sizeType">
+           <enum>QSizePolicy::Policy::Fixed</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>230</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="chatPage">
+        <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+            <layout class="QHBoxLayout" name="horizontalLayout">
+              <!-- 左侧：聊天区域 -->
+              <item>
+                <widget class="QTextEdit" name="roomTextEdit">
+                  <property name="minimumSize">
+                    <size>
+                      <width>0</width>
+                      <height>0</height>
+                    </size>
+                  </property>
+                  <property name="maximumSize">
+                    <size>
+                      <width>16777215</width>
+                      <height>16777215</height>
+                    </size>
+                  </property>
+                </widget>
+              </item>
+
+              <!-- 右侧：用户列表区域 -->
+              <item>
+                <layout class="QVBoxLayout" name="rightPanelLayout">
+                  <!-- 在线用户列表标题 -->
+                  <item>
+                    <widget class="QLabel" name="onlineUsersLabel">
+                      <property name="text">
+                        <string>在线用户</string>
+                      </property>
+                      <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                      </property>
+                      <property name="styleSheet">
+                        <string notr="true">font-weight: bold; background-color: #e0e0e0; padding: 5px;</string>
+                      </property>
+                    </widget>
+                  </item>
+
+                  <!-- 用户列表 -->
+                  <item>
+                    <widget class="QListWidget" name="userListWidget">
+                      <property name="minimumSize">
+                        <size>
+                          <width>150</width>
+                          <height>0</height>
+                        </size>
+                      </property>
+                      <property name="maximumSize">
+                        <size>
+                          <width>200</width>
+                          <height>16777215</height>
+                        </size>
+                      </property>
+                      <property name="selectionMode">
+                        <enum>QAbstractItemView::SingleSelection</enum>
+                      </property>
+                    </widget>
+                  </item>
+
+                  <!-- 用户列表操作按钮 -->
+                  <item>
+                    <layout class="QHBoxLayout" name="userListButtonLayout">
+                      <item>
+                        <widget class="QPushButton" name="addContactButton">
+                          <property name="text">
+                            <string>添加联系人</string>
+                          </property>
+                          <property name="toolTip">
+                            <string>将选中的用户添加到联系人列表</string>
+                          </property>
+                        </widget>
+                      </item>
+                      <item>
+                        <widget class="QPushButton" name="refreshUsersButton">
+                          <property name="text">
+                            <string>刷新</string>
+                          </property>
+                          <property name="toolTip">
+                            <string>刷新在线用户列表</string>
+                          </property>
+                        </widget>
+                      </item>
+                    </layout>
+                  </item>
+
+                  <!-- 分隔线 -->
+                  <item>
+                    <widget class="QFrame" name="line">
+                      <property name="frameShape">
+                        <enum>QFrame::HLine</enum>
+                      </property>
+                      <property name="frameShadow">
+                        <enum>QFrame::Sunken</enum>
+                      </property>
+                    </widget>
+                  </item>
+
+                  <!-- 联系人列表标题 -->
+                  <item>
+                    <widget class="QLabel" name="contactsLabel">
+                      <property name="text">
+                        <string>我的联系人</string>
+                      </property>
+                      <property name="alignment">
+                        <set>Qt::AlignCenter</set>
+                      </property>
+                      <property name="styleSheet">
+                        <string notr="true">font-weight: bold; background-color: #e0e0e0; padding: 5px;</string>
+                      </property>
+                    </widget>
+                  </item>
+
+                  <!-- 联系人列表 -->
+                  <item>
+                    <widget class="QListWidget" name="contactsListWidget">
+                      <property name="minimumSize">
+                        <size>
+                          <width>150</width>
+                          <height>100</height>
+                        </size>
+                      </property>
+                      <property name="maximumSize">
+                        <size>
+                          <width>200</width>
+                          <height>16777215</height>
+                        </size>
+                      </property>
+                    </widget>
+                  </item>
+                </layout>
+              </item>
+            </layout>
+          </item>
+
+          <!-- 底部：消息输入区域 -->
+          <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_2">
+              <!-- 消息类型选择 -->
+              <item>
+                <widget class="QLabel" name="msgTypeLabel">
+                  <property name="text">
+                    <string>类型:</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QComboBox" name="msgTypeComboBox">
+                  <item>
+                    <property name="text">
+                      <string>群聊</string>
+                    </property>
+                  </item>
+                  <item>
+                    <property name="text">
+                      <string>私聊</string>
+                    </property>
+                  </item>
+                </widget>
+              </item>
+
+              <!-- 接收者选择 -->
+              <item>
+                <widget class="QLabel" name="receiverLabel">
+                  <property name="text">
+                    <string>接收者:</string>
+                  </property>
+                </widget>
+              </item>
+              <item>
+                <widget class="QComboBox" name="receiverComboBox">
+                  <property name="editable">
+                    <bool>true</bool>
+                  </property>
+                  <property name="placeholderText">
+                    <string>选择或输入用户名</string>
+                  </property>
+                  <property name="minimumWidth">
+                    <number>120</number>
+                  </property>
+                </widget>
+              </item>
+
+              <!-- 消息输入框 -->
+              <item>
+                <widget class="QLineEdit" name="sayLineEdit">
+                  <property name="placeholderText">
+                    <string>输入消息内容...</string>
+                  </property>
+                </widget>
+              </item>
+
+              <!-- 发送按钮 -->
+              <item>
+                <widget class="QPushButton" name="sayButton">
+                  <property name="text">
+                    <string>发送</string>
+                  </property>
+                  <property name="minimumWidth">
+                    <number>60</number>
+                  </property>
+                </widget>
+              </item>
+
+              <!-- 退出按钮 -->
+              <item>
+                <widget class="QPushButton" name="logoutButton">
+                  <property name="text">
+                    <string>退出登录</string>
+                  </property>
+                  <property name="minimumWidth">
+                    <number>80</number>
+                  </property>
+                </widget>
+              </item>
+            </layout>
+          </item>
+        </layout>
+       </widget>
+      </widget>
+    </item>
+   </layout>
+  </widget>
+  </widget>
+</ui>

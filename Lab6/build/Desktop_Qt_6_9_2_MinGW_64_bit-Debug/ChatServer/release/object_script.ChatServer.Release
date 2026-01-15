@@ -1,0 +1,11 @@
+release/chatserver.o
+release/database.o
+release/main.o
+release/mainwindow.o
+release/serverworker.o
+release/threadedserver.o
+release/moc_chatserver.o
+release/moc_database.o
+release/moc_mainwindow.o
+release/moc_serverworker.o
+release/moc_threadedserver.o
